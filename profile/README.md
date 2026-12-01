@@ -36,4 +36,4 @@ Shortcuts that work without the app, built with Apple's Shortcuts only:
 
 Posare is made by an indie developer in Munich. Questions, bugs or ideas: [hello@posare.app](mailto:hello@posare.app)
 
-<sub>The app is in German for now. You can speak in many languages.</sub>
+<sub>Available in English and German. You can speak in many languages.</sub>
